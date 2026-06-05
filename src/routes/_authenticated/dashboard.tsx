@@ -120,7 +120,11 @@ function Dashboard() {
             Envie o comprovante de pagamento pelo WhatsApp para que nossa equipe ative seu perfil.
           </p>
           <a
-            href={whatsappPaymentLink({ plan: profile.type as AccountType })}
+            href={whatsappPaymentLink({
+              type: profile.type as AccountType,
+              fullName: profile.full_name ?? "",
+              email: profile.email ?? "",
+            })}
             className="mt-3 inline-flex items-center gap-2 rounded-lg bg-warning px-4 py-2 text-sm font-semibold text-white"
           >
             <MessageCircle className="h-4 w-4" />
@@ -285,7 +289,7 @@ function PrestadorDashboard({ userId, qc }: { userId: string; qc: any }) {
         <h2 className="text-lg font-bold">Meus serviços</h2>
         <ul className="mt-3 space-y-2">
           {services.map((s, i) => (
-            >
+            <li key={i} className="flex items-center justify-between gap-2">
               <span>{s.name} {s.price && <span className="ml-2 text-xs text-muted-foreground">{s.price}</span>}</span>
               <button onClick={() => delSvc(i)} className="rounded bg-danger p-1 text-white"><Trash2 className="h-3 w-3" /></button>
             </li>
@@ -299,7 +303,7 @@ function PrestadorDashboard({ userId, qc }: { userId: string; qc: any }) {
           <button onClick={addSvc} className="rounded-lg bg-brand px-4 text-sm font-semibold text-white"><Plus className="h-4 w-4" /></button>
           </div>
         </section>
-      </div>
+        
     </>
   );
 }
@@ -426,9 +430,9 @@ function EmpresaDashboard({ userId, qc }: { userId: string; qc: any }) {
       <section className="card-pn mt-6 p-6">
         <h2 className="text-lg font-bold">Minhas vagas</h2>
         <ul className="mt-3 space-y-2">
-          {vagas.length === 0 && >Sem vagas ainda.</li>}
+          {vagas.length === 0 && <li className="text-sm text-muted-foreground">Sem vagas ainda.</li>}
           {vagas.map((x: any) => (
-            >
+            <li key={x.id} className="flex items-center justify-between gap-4">
               <div>
                 <div className="font-semibold">{x.title}</div>
                 <div className="text-xs text-muted-foreground">
@@ -527,11 +531,11 @@ function FreelancerDashboard({ userId, qc }: { userId: string; qc: any }) {
       <section className="card-pn mt-6 p-6">
         <h2 className="text-lg font-bold">Meus pedidos</h2>
         <ul className="mt-3 space-y-2">
-          {reqs.length === 0 &&           {reqs.length === 0 && (
-            >Sem pedidos ainda.</li>
+          {reqs.length === 0 && (
+            <li>Sem pedidos ainda.</li>
           )}
           {reqs.map((x: any) => (
-            >
+            <li key={x.id}>
               <div>
                 <div className="font-semibold">{x.title}</div>
                 <div className="text-xs text-muted-foreground">

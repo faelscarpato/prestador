@@ -37,7 +37,7 @@ export function EditPrestadorModal({ prestador, onClose }: Props) {
 
         <div className="grid gap-3">
           <div>
-            abel className="text-xs font-medium text-muted-foreground">Especialidade</label>
+            <label className="text-xs font-medium text-muted-foreground">Especialidade</label>
             <input
               value={form.specialty}
               onChange={(e) => setForm({ ...form, specialty: e.target.value })}
@@ -46,7 +46,7 @@ export function EditPrestadorModal({ prestador, onClose }: Props) {
             />
           </div>
           <div>
-            abel className="text-xs font-medium text-muted-foreground">URL do Portfólio</label>
+            <label className="text-xs font-medium text-muted-foreground">URL do Portfólio</label>
             <input
               value={form.portfolio_url}
               onChange={(e) => setForm({ ...form, portfolio_url: e.target.value })}

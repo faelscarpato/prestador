@@ -41,35 +41,35 @@ export function EditEmpresaModal({ empresa, onClose }: Props) {
 
         <div className="grid gap-3 md:grid-cols-2">
           <div className="md:col-span-2">
-            abel className="text-xs font-medium text-muted-foreground">Razão Social</label>
+            <label className="text-xs font-medium text-muted-foreground">Razão Social</label>
             <input value={form.razao_social} onChange={(e) => setForm({ ...form, razao_social: e.target.value })}
               className="mt-1 h-10 w-full rounded-lg border border-input bg-background px-3 text-sm" />
           </div>
           <div>
-            abel className="text-xs font-medium text-muted-foreground">CNPJ</label>
+            <label className="text-xs font-medium text-muted-foreground">CNPJ</label>
             <input value={form.cnpj} onChange={(e) => setForm({ ...form, cnpj: e.target.value })}
               placeholder="00.000.000/0001-00"
               className="mt-1 h-10 w-full rounded-lg border border-input bg-background px-3 text-sm" />
           </div>
           <div>
-            abel className="text-xs font-medium text-muted-foreground">Setor</label>
+            <label className="text-xs font-medium text-muted-foreground">Setor</label>
             <input value={form.sector} onChange={(e) => setForm({ ...form, sector: e.target.value })}
               placeholder="Tecnologia, Saúde..."
               className="mt-1 h-10 w-full rounded-lg border border-input bg-background px-3 text-sm" />
           </div>
           <div className="md:col-span-2">
-            abel className="text-xs font-medium text-muted-foreground">Descrição</label>
+            <label className="text-xs font-medium text-muted-foreground">Descrição</label>
             <textarea value={form.description} onChange={(e) => setForm({ ...form, description: e.target.value })}
               rows={3} className="mt-1 w-full rounded-lg border border-input bg-background p-3 text-sm" />
           </div>
           <div>
-            abel className="text-xs font-medium text-muted-foreground">Website</label>
+            <label className="text-xs font-medium text-muted-foreground">Website</label>
             <input value={form.website} onChange={(e) => setForm({ ...form, website: e.target.value })}
               placeholder="https://..."
               className="mt-1 h-10 w-full rounded-lg border border-input bg-background px-3 text-sm" />
           </div>
           <div>
-            abel className="text-xs font-medium text-muted-foreground">URL do Logo</label>
+            <label className="text-xs font-medium text-muted-foreground">URL do Logo</label>
             <input value={form.logo_url} onChange={(e) => setForm({ ...form, logo_url: e.target.value })}
               placeholder="https://..."
               className="mt-1 h-10 w-full rounded-lg border border-input bg-background px-3 text-sm" />

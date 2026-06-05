@@ -45,7 +45,7 @@ export function EditProfileModal({ profile, onClose }: Props) {
 
         <div className="grid gap-3">
           <div>
-            abel className="text-xs font-medium text-muted-foreground">Nome completo</label>
+            <label className="text-xs font-medium text-muted-foreground">Nome completo</label>
             <input
               value={form.full_name}
               onChange={(e) => setForm({ ...form, full_name: e.target.value })}
@@ -54,7 +54,7 @@ export function EditProfileModal({ profile, onClose }: Props) {
           </div>
 
           <div>
-            abel className="text-xs font-medium text-muted-foreground">Bio</label>
+            <label className="text-xs font-medium text-muted-foreground">Bio</label>
             <textarea
               value={form.bio}
               onChange={(e) => setForm({ ...form, bio: e.target.value })}
@@ -65,7 +65,7 @@ export function EditProfileModal({ profile, onClose }: Props) {
 
           <div className="grid grid-cols-2 gap-3">
             <div>
-              abel className="text-xs font-medium text-muted-foreground">Cidade</label>
+              <label className="text-xs font-medium text-muted-foreground">Cidade</label>
               <input
                 value={form.city}
                 onChange={(e) => setForm({ ...form, city: e.target.value })}
@@ -73,7 +73,7 @@ export function EditProfileModal({ profile, onClose }: Props) {
               />
             </div>
             <div>
-              abel className="text-xs font-medium text-muted-foreground">UF</label>
+              <label className="text-xs font-medium text-muted-foreground">UF</label>
               <input
                 value={form.state}
                 onChange={(e) => setForm({ ...form, state: e.target.value.toUpperCase().slice(0, 2) })}
@@ -83,7 +83,7 @@ export function EditProfileModal({ profile, onClose }: Props) {
           </div>
 
           <div>
-            abel className="text-xs font-medium text-muted-foreground">WhatsApp</label>
+            <label className="text-xs font-medium text-muted-foreground">WhatsApp</label>
             <input
               value={form.phone_whatsapp}
               onChange={(e) => setForm({ ...form, phone_whatsapp: e.target.value })}
@@ -93,7 +93,7 @@ export function EditProfileModal({ profile, onClose }: Props) {
           </div>
 
           <div>
-            abel className="text-xs font-medium text-muted-foreground">URL do Avatar</label>
+            <label className="text-xs font-medium text-muted-foreground">URL do Avatar</label>
             <input
               value={form.avatar_url}
               onChange={(e) => setForm({ ...form, avatar_url: e.target.value })}
@@ -103,7 +103,7 @@ export function EditProfileModal({ profile, onClose }: Props) {
           </div>
 
           <div>
-            abel className="text-xs font-medium text-muted-foreground">URL da Capa</label>
+            <label className="text-xs font-medium text-muted-foreground">URL da Capa</label>
             <input
               value={form.cover_url}
               onChange={(e) => setForm({ ...form, cover_url: e.target.value })}
