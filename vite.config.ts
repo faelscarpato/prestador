@@ -11,8 +11,7 @@ export default defineConfig({
     tsconfigPaths(), // Resolução de caminhos (paths) do TypeScript
 tailwindcss(),
   ],
-  server: {
-    port: 5173,
-    strictPort: false,
-  }
+ server: {
+    ssr: false,
+  },
 });
