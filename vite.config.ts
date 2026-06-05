@@ -4,11 +4,13 @@ import tsconfigPaths from 'vite-tsconfig-paths';
 
 export default defineConfig({
   plugins: [
-    tanstackStart({
-      server: {
-        preset: 'static', // SPA para Cloudflare Pages
-      },
-    }),
+    tanstackStart(),
     tsconfigPaths(),
   ],
+  server: {
+    ssr: false,
+  },
+  build: {
+    outDir: 'dist/client',
+  },
 });
